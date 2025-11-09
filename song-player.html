@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Song Player - Classical Music</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="player-page">
+    <div class="container">
+        <header class="page-header">
+            <a href="song-list.html" class="btn-back">← Back to Songs</a>
+        </header>
+        
+        <main class="player-content">
+            <div class="player-section">
+                <div class="song-details" id="songDetails">
+                    <h1 id="songTitle"></h1>
+                    <p class="song-artist" id="songArtist"></p>
+                    <span class="song-language" id="songLanguage"></span>
+                </div>
+                
+                <div class="embed-player">
+                    <iframe id="playerFrame" width="100%" height="400" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/navigation.js"></script>
+    <script src="js/player.js"></script>
+    <script>
+        // Get song ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const songId = urlParams.get('id');
+        
+        if (!songId) {
+            window.location.href = 'song-list.html';
+        }
+        
+        // Load and display song
+        async function loadSong() {
+            try {
+                const response = await fetch('data/songs.json');
+                const data = await response.json();
+                const song = data.songs.find(s => s.id === songId && s.type === 'song');
+                
+                if (!song) {
+                    window.location.href = 'song-list.html';
+                    return;
+                }
+                
+                // Display song info
+                document.getElementById('songTitle').textContent = song.title;
+                document.getElementById('songArtist').textContent = song.artist;
+                document.getElementById('songLanguage').textContent = song.language;
+                document.title = `${song.title} - Classical Music`;
+                
+                // Load embedded player
+                const playerFrame = document.getElementById('playerFrame');
+                playerFrame.src = song.embedUrl;
+            } catch (error) {
+                console.error('Error loading song:', error);
+            }
+        }
+        
+        loadSong();
+    </script>
+</body>
+</html>
+

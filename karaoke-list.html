@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karaoke Songs - Classical Music</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="list-page">
+    <div class="container">
+        <header class="page-header">
+            <h1>Karaoke Songs</h1>
+            <a href="selection.html" class="btn-back">← Back</a>
+        </header>
+        
+        <div class="filter-tabs">
+            <button class="tab-btn active" data-filter="all">All</button>
+            <button class="tab-btn" data-filter="Tamil">Tamil</button>
+            <button class="tab-btn" data-filter="English">English</button>
+        </div>
+        
+        <main class="songs-grid" id="songsGrid">
+            <!-- Songs will be loaded here by JavaScript -->
+        </main>
+    </div>
+    
+    <script src="js/navigation.js"></script>
+    <script>
+        // Wait for DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            loadKaraokeSongs();
+        });
+        
+        // Load and display karaoke songs
+        async function loadKaraokeSongs() {
+            try {
+                const response = await fetch('data/songs.json');
+                const data = await response.json();
+                const karaokeSongs = data.songs.filter(song => song.type === 'karaoke');
+                
+                displaySongs(karaokeSongs);
+                setupFilters(karaokeSongs);
+            } catch (error) {
+                console.error('Error loading songs:', error);
+            }
+        }
+        
+        function displaySongs(songs) {
+            const grid = document.getElementById('songsGrid');
+            grid.innerHTML = '';
+            
+            if (songs.length === 0) {
+                grid.innerHTML = '<p class="no-songs">No songs found</p>';
+                return;
+            }
+            
+            songs.forEach(song => {
+                const songCard = document.createElement('div');
+                songCard.className = 'song-card';
+                songCard.dataset.language = song.language;
+                songCard.innerHTML = `
+                    <div class="song-info">
+                        <h3>${song.title}</h3>
+                        <p class="song-artist">${song.artist}</p>
+                        <span class="song-language">${song.language}</span>
+                    </div>
+                    <button class="btn-play" data-song-id="${song.id}">Play</button>
+                `;
+                
+                songCard.querySelector('.btn-play').addEventListener('click', function() {
+                    window.location.href = `karaoke-player.html?id=${song.id}`;
+                });
+                
+                grid.appendChild(songCard);
+            });
+        }
+        
+        function setupFilters(allSongs) {
+            const filterButtons = document.querySelectorAll('.tab-btn');
+            
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Update active state
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter songs
+                    const filter = this.dataset.filter;
+                    let filteredSongs = allSongs;
+                    
+                    if (filter !== 'all') {
+                        filteredSongs = allSongs.filter(song => song.language === filter);
+                    }
+                    
+                    displaySongs(filteredSongs);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,95 @@
+{
+  "songs": [
+    {
+      "id": "tamil-song-1",
+      "title": "Nenjukkul Peidhidum",
+      "artist": " Harris Jayaraj",
+      "language": "Tamil",
+      "type": "song",
+      "embedUrl": "https://www.youtube.com/embed/FzLpP8VBC6E",
+      "lyrics": ""
+    },
+    {
+      "id": "tamil-song-2",
+      "title": "Kondukulla Enna Vachu",
+      "artist": "Ilaiyaraaja",
+      "language": "Tamil",
+      "type": "song",
+      "embedUrl": "https://www.youtube.com/embed/XQBFFtDQDSI",
+      "lyrics": ""
+    },
+    {
+      "id": "tamil-song-3",
+      "title": "Venaam Machan vendam",
+      "artist": "Various Artists",
+      "language": "Tamil",
+      "type": "song",
+      "embedUrl": "https://www.youtube.com/embed/Q_RiJmvmcyQ",
+      "lyrics": ""
+    },
+    {
+      "id": "english-song-1",
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "language": "English",
+      "type": "song",
+      "embedUrl": "https://www.youtube.com/embed/W0DM5lcj6mw",
+      "lyrics": ""
+    },
+    {
+      "id": "english-song-2",
+      "title": "Die With A Smile ",
+      "artist": "Lady Gaga, Bruno Mars",
+      "language": "English",
+      "type": "song",
+      "embedUrl": "https://www.youtube.com/embed/kPa7bsKwL-c",
+      "lyrics": ""
+    },
+    {
+      "id": "tamil-karaoke-1",
+      "title": "Enna Solla Pogirai",
+      "artist": "A.R. Rahman",
+      "language": "Tamil",
+      "type": "karaoke",
+      "embedUrl": "https://www.youtube.com/embed/sBB2-IHcBIM",
+      "lyrics": "Illai illai solla\nOru kanam podhum\nIllai endru sollai\nThanghuvathendraal\nInnum innum enakkor\nJenmam vendum\nEnna solla pogiraai\n\nSandhana thendralai\nJannalgal thandithal\nNyaayamaa nyaayamaa\n\nKaadhalin kelvikku\nKangalin badhil enna\nMaunamaa maunamaa\n\nAnbae endhan kaadhal solla\nNodi ondru pothumae\nAdhai naanum\nMeippikkathanae\nOru aayul vendumae\n\nIllai illai solla\nOru kanam podhum\nIllai endru sollai\nThanghuvathendraal\nInnum innum enakkor\nJenmam vendum\nEnna solla pogiraai\nEnna solla pogiraai\n\nSandhana thendralai\nJannalgal thandithal\nNyaayamaa nyaayamaa\n\nKaadhalin kelvikku\nKangalin badhil enna\nMaunamaa maunamaa\n\nAnbae endhan kaadhal solla\nNodi ondru pothumae\nAdhai naanum\nMeippikkathanae\nOru aayul vendumae"
+    },
+    {
+      "id": "tamil-karaoke-2",
+      "title": "Pirai Thedum Iravilae",
+      "artist": "G.V. Prakash Kumar",
+      "language": "Tamil",
+      "type": "karaoke",
+      "embedUrl": "https://www.youtube.com/embed/MDi6UkRmOs4",
+      "lyrics": "Pirai thedum iravilae uyirae\nEdhai thedi alaigiraai\nKadhai solla azhaikiren uyirae\nAnbae nee vaa\n\nPirai thedum iravilae uyirae\nEdhai thedi alaigiraai\nKadhai solla azhaikiren uyirae\nAnbae nee vaa\n\nIrulil kanneerum edharku\nMadiyil kan mooda vaa\nAzhagae intha sogam edharku\nNaan un thaayum allava\n\nUnakkena mattum vaazhum idhayam adi\nUyir ulla varai naan un adimaiyadi\n\nPirai thedum iravilae uyirae\nEdhai thedi alaigiraai\nKadhai solla azhaikiren uyirae\nAnbae nee vaa\n\nAzhuthaal un paarvaiyum\nAyanthaal un kaalgalum\nAdhikaalaiyin koodalil\nSogam theerkkum podhuma\n\nNizhal thedidum aanmaiyum\nNijam thedidum penmaiyum\nOru porvaiyil vaazhum inbam\nDheivam thantha sonthama\n\nEn aayul reghai neeyadi\nEn aani veradi\nSumai thaangum endhan kanmani\nEnnai sudum pani\n\nUnakkena mattum vaazhum idhayamadi\nUyirulla varai naan un adimaiyadi\n\nPirai thedum iravilae uyirae\nEdhai thedi alaigiraai\nKadhai solla azhaikiren uyirae\nAnbae nee vaa\n\nVizhiyin antha thedalum\nAlaiyum undhan nenjamum\nPurinthalae podhumae\nYezhu jenmam thaanguven\n\nAnal melae vaazhgiraai\nNadhi polae paaigiraai\nOru kaaranam illaiyae\nMeesai vaitha pillaiyae\n\nIdhai kaadhal endru solvatha\nNizhal kaainthu kolvatha\nDhinam kollum intha bhoomiyil\nNee varam tharum idam"
+    },
+    {
+      "id": "tamil-karaoke-3",
+      "title": "Nenjukkulle",
+      "artist": "A.R. Rahman",
+      "language": "Tamil",
+      "type": "karaoke",
+      "embedUrl": "https://www.youtube.com/embed/KzoYKsXOFkQ",
+      "lyrics": "Nenjukkulla\nUmma mudinjirukken\n\nNenjukkulla\nUmma mudinjirukken\nInga yethisaiyil\nYempozhappu vidinjirukko\nVella paarva\nVeesiviteer munnadi\nItha thaangatha manasu\nThanni patta kannadi\n\nVanna maniyaaram\nValathukai kediyaaram\nAanai puliyellaam\nAdakum athigaram\n\nNeer pona pinnum\nNizhal mattum pogalayae pogalayae\nNenjukuliyil nizhal vanthu\nVizhunthiruchu\n\nApa niminthava thaan\nAparama kuniyalayae kuniyalayae\nKodakambi pola manam\nKuthi nikkuthae\n\nNenjukkulla\nUmma mudinjirukken\n\nNenjukkulla\nUmma mudinjirukken\nInga yethisaiyil\nYempozhappu vidinjirukko\n\nPachi orangiruchu\nPaal thayiraa thoongiruchu\nIchi marathu mela\nEla kuda thoongiruchu\n\nKaasa noikkaarigalum\nKannurangum velaiyila\nAasa noi vanthamaga\nAranimisham thungalaiyae\n\nNenjukkulla\nUmma mudinjirukken\nInga yethisaiyil\nYempozhappu vidinjirukko\n\nOru vaai yerangalayae\nUll naaku nanaiyalaiyae\nEzhettu naala\nEchil muzhungalaiyae\n\nYelae ilanchirukki\nYetho solla mudiyalayae\nRubber valavikkellaam\nSaththamida vaaiyillaiyae\n\nOh nenjukkulla\nUmma mudinjirukken\nInga yethisaiyil\nYempozhappu vidinjirukko\nVella paarva\nVeesiviteer munnadi\nItha thaangatha manasu\nThanni patta kannadi\n\nVanna maniyaaram\nValathukai kediyaaram\nAanai puliyellaam\nAdakum athigaram\n\nNeer pona pinnum\nNizhal mattum pogalayae pogalayae\nNenjukuliyil nizhal vanthu\nVizhunthiruchu\n\nApa niminthava thaan\nAparama kuniyalayae kuniyalayae\nKodakambi pola manam\nKuthi nikkuthae\n\nNenjukkulla\nUmma mudinjirukken\n\nNenjukkulla\nUmma mudinjirukken\nInga yethisaiyil\nYempozhappu vidinjirukko"
+    },
+    {
+      "id": "english-karaoke-1",
+      "title": "Love me like you do",
+      "artist": "Ellie Goulding",
+      "language": "English",
+      "type": "karaoke",
+      "embedUrl": "https://www.youtube.com/embed/tW0UjwMOQz8",
+      "lyrics": "You're the light, you're the night\nYou're the color of my blood\nYou're the cure, you're the pain\nYou're the only thing I wanna touch\nNever knew that it could mean so much, so much\n\nYou're the fear, I don't care\n'Cause I've never been so high\nFollow me through the dark\nLet me take you past our satellites\nYou can see the world you brought to life, to life\n\nSo love me like you do, lo-lo-love me like you do\nLove me like you do, lo-lo-love me like you do\nTouch me like you do, to-to-touch me like you do\nWhat are you waiting for?\n\nFading in, fading out\nOn the edge of paradise\nEvery inch of your skin is a holy grail I've got to find\nOnly you can set my heart on fire, on fire\nYeah, I'll let you set the world on fire, on fire\n\nSo love me like you do, lo-lo-love me like you do\nLove me like you do, lo-lo-love me like you do\nTouch me like you do, to-to-touch me like you do\nWhat are you waiting for?\n\nI'll let you set the world on fire, on fire\nSo love me like you do, lo-lo-love me like you do\nLove me like you do, lo-lo-love me like you do\nTouch me like you do, to-to-touch me like you do\nWhat are you waiting for?\n\nLove me like you do, lo-lo-love me like you do\nLove me like you do, lo-lo-love me like you do\nTouch me like you do, to-to-touch me like you do\nWhat are you waiting for?"
+    },
+    {
+      "id": "english-karaoke-2",
+      "title": "Who says",
+      "artist": "Selena Gomez",
+      "language": "English",
+      "type": "karaoke",
+      "embedUrl": "https://www.youtube.com/embed/WfCz7hV-bJk",
+      "lyrics": "I wouldn't wanna be anybody else\nYou made me insecure\nTold me I wasn't good enough\nBut who are you to judge\nWhen you're a diamond in the rough\nI'm sure you got some things\nYou'd like to change about yourself\nBut when it comes to me\nI wouldn't want to be anybody else\n\nI'm no beauty queen\nI'm just beautiful me\nYou've got every right\nTo a beautiful life\nCome on\n\nWho says, who says you're not perfect?\nWho says you're not worth it?\nWho says you're the only one that's hurting?\nTrust me, that's the price of beauty\nWho says you're not pretty?\nWho says you're not beautiful?\nWho says?\n\nIt's such a funny thing\nHow nothing's funny when it's you\nYou tell 'em what you mean\nBut they keep whiting out the truth\nIt's like a work of art\nThat never gets to see the light\nKeep you beneath the stars\nWon't let you touch the sky\n\nI'm no beauty queen\nI'm just beautiful me\nYou've got every right\nTo a beautiful life\nCome on\n\nWho says, who says you're not perfect?\nWho says you're not worth it?\nWho says you're the only one that's hurting?\nTrust me, that's the price of beauty\nWho says you're not pretty?\nWho says you're not beautiful?\nWho says?\n\nWho says you're not star potential?\nWho says you're not presidential?\nWho says you can't be in movies?\nListen to me, listen to me\nWho says you can't be in movies?\nWho says you can't be in movies?\nWho says you can't be in movies?\nWho says?\n\nWho says, who says you're not perfect?\nWho says you're not worth it?\nWho says you're the only one that's hurting?\nTrust me, that's the price of beauty\nWho says you're not pretty?\nWho says you're not beautiful?\nWho says?"
+    }
+  ]
+}
+

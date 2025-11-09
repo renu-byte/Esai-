@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karaoke Player - Classical Music</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="player-page">
+    <div class="container">
+        <header class="page-header">
+            <a href="karaoke-list.html" class="btn-back">← Back to Karaoke</a>
+        </header>
+        
+        <main class="player-content">
+            <div class="player-section">
+                <div class="song-details" id="songDetails">
+                    <h1 id="songTitle"></h1>
+                    <p class="song-artist" id="songArtist"></p>
+                </div>
+                
+                <div class="embed-player">
+                    <iframe id="playerFrame" width="100%" height="400" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <div class="lyrics-section">
+                <h2>Lyrics</h2>
+                <div class="lyrics-display" id="lyricsDisplay">
+                    <!-- Lyrics will be displayed here -->
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/navigation.js"></script>
+    <script src="js/player.js"></script>
+    <script>
+        // Get song ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const songId = urlParams.get('id');
+        
+        if (!songId) {
+            window.location.href = 'karaoke-list.html';
+        }
+        
+        // Load and display song
+        async function loadKaraokeSong() {
+            try {
+                const response = await fetch('data/songs.json');
+                const data = await response.json();
+                const song = data.songs.find(s => s.id === songId && s.type === 'karaoke');
+                
+                if (!song) {
+                    window.location.href = 'karaoke-list.html';
+                    return;
+                }
+                
+                // Display song info
+                document.getElementById('songTitle').textContent = song.title;
+                document.getElementById('songArtist').textContent = song.artist;
+                document.title = `${song.title} - Karaoke - Classical Music`;
+                
+                // Load embedded player
+                const playerFrame = document.getElementById('playerFrame');
+                playerFrame.src = song.embedUrl;
+                
+                // Display lyrics
+                const lyricsDisplay = document.getElementById('lyricsDisplay');
+                if (song.lyrics) {
+                    lyricsDisplay.innerHTML = song.lyrics.split('\n').map(line => 
+                        line.trim() ? `<p>${line}</p>` : '<br>'
+                    ).join('');
+                } else {
+                    lyricsDisplay.innerHTML = '<p class="no-lyrics">Lyrics not available</p>';
+                }
+            } catch (error) {
+                console.error('Error loading song:', error);
+            }
+        }
+        
+        loadKaraokeSong();
+    </script>
+</body>
+</html>
+
